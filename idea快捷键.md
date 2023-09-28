@@ -1,0 +1,10 @@
+- 快速生成语句
+  - main()方法：psvm
+  - 输出语句：sout
+- 内容辅助
+  - 内容提示、代码补全等：Ctrl + Alt + Space
+- 注释
+  - 单行：Ctrl +/
+  - 多行：Ctrl + Shift + /
+- 格式化
+  - Ctrl + Alt + L
